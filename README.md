@@ -2140,6 +2140,10 @@ Arxiv 2018.  / [PDF](https://arxiv.org/abs/1812.01161)
 Public benchmark and comparison site for text-to-image models with side-by-side outputs, pass-rate summaries, and methodology pages.<br>
 [Website](https://imagebench.ai)
 
+**LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis**<br>
+*Haoxiang Cao, Yuxuan Zhang, Penghui Du, Bo Li, Jiajiong Cao, Yingying Fan, Zimeng Wu, Yifu Luo, Mingzhe Zheng, Junwen Miao, Huaisong Zhang, Yang Yao, Yu Wang, Dongfu Jiang, Ping Nie, Wenhu Chen, Changqian Yu, Kelsey Allen, Chaoqun Wang*<br>
+NeurIPS 2026 Evaluations and Datasets Track.  / [PDF](https://arxiv.org/abs/2611.06856) / [Project](https://www.long-banana.com/) / [Code](https://github.com/TIGER-AI-Lab/LongBanana)
+
 ## Related Surveys
 
 **Personalized Generation In Large Model Era: A Survey**<br>
